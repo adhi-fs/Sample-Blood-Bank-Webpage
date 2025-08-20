@@ -1,0 +1,63 @@
+<link rel="stylesheet" href="./find.css">
+<section>
+  <h2>Find Blood Availability</h2>
+  <div class="search-box">
+    <form>
+      <label for="blood-group">Select Blood Group:</label>
+      <select id="blood-group" name="blood-group">
+        <option>--Choose--</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+      </select>
+
+      <label for="city">City:</label>
+      <input type="text" id="city" placeholder="Enter city name">
+
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <div class="results">
+    <h3>Available Blood Units</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Blood Bank</th>
+          <th>City</th>
+          <th>Blood Group</th>
+          <th>Units</th>
+          <th>Contact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>City Central Blood Bank</td>
+          <td>Coimbatore</td>
+          <td>O+</td>
+          <td>12</td>
+          <td>0422-111111</td>
+        </tr>
+        <tr>
+          <td>KMCH Hospital</td>
+          <td>Coimbatore</td>
+          <td>B+</td>
+          <td>9</td>
+          <td>0422-222222</td>
+        </tr>
+        <tr>
+          <td>Apollo Hospital</td>
+          <td>Salem</td>
+          <td>A+</td>
+          <td>11</td>
+          <td>0427-555555</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
